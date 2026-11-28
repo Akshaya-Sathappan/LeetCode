@@ -331,6 +331,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
+| [1376-time-needed-to-inform-all-employees](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/1376-time-needed-to-inform-all-employees/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -420,6 +421,7 @@
 | [0785-is-graph-bipartite](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0841-keys-and-rooms/) | Medium |
+| [1376-time-needed-to-inform-all-employees](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/1376-time-needed-to-inform-all-employees/) | Medium |
 | [1462-course-schedule-iv](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/1462-course-schedule-iv/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/1631-path-with-minimum-effort/) | Medium |
 ## Breadth-First Search
@@ -444,6 +446,7 @@
 | [0802-find-eventual-safe-states](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0841-keys-and-rooms/) | Medium |
 | [0994-rotting-oranges](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0994-rotting-oranges/) | Medium |
+| [1376-time-needed-to-inform-all-employees](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/1376-time-needed-to-inform-all-employees/) | Medium |
 | [1462-course-schedule-iv](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/1462-course-schedule-iv/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/1631-path-with-minimum-effort/) | Medium |
 ## Graph Theory
