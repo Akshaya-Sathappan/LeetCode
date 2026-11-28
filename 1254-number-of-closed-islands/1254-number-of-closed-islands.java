@@ -16,7 +16,6 @@ class Solution {
     public boolean bfs(boolean[][] visited, int[][] grid, int i, int j){
         Queue<int[]> q = new ArrayDeque<>();
         int[][] directions = {{1, 0}, {0, 1}, {-1, 0}, {0, -1}};
-        int result = 0;
         boolean touchesBoundary = false;
 
         q.add(new int[] {i, j});
