@@ -468,6 +468,7 @@
 | [0802-find-eventual-safe-states](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0841-keys-and-rooms/) | Medium |
 | [1462-course-schedule-iv](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/1462-course-schedule-iv/) | Medium |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/1557-minimum-number-of-vertices-to-reach-all-nodes/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -479,6 +480,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0207-course-schedule/) | Medium |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/1557-minimum-number-of-vertices-to-reach-all-nodes/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
