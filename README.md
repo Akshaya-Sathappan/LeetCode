@@ -24,6 +24,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0253-meeting-rooms-ii](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0253-meeting-rooms-ii/) | Medium |
+| [0269-alien-dictionary](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0269-alien-dictionary/) | Hard |
 | [0286-walls-and-gates](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0286-walls-and-gates/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0349-intersection-of-two-arrays/) | Easy |
@@ -242,6 +243,7 @@
 | [0168-excel-sheet-column-title](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0168-excel-sheet-column-title/) | Easy |
 | [0171-excel-sheet-column-number](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0266-palindrome-permutation](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0266-palindrome-permutation/) | Easy |
+| [0269-alien-dictionary](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0269-alien-dictionary/) | Hard |
 | [0290-word-pattern](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0290-word-pattern/) | Easy |
 | [0340-longest-substring-with-at-most-k-distinct-characters](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0340-longest-substring-with-at-most-k-distinct-characters/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0424-longest-repeating-character-replacement/) | Medium |
@@ -412,6 +414,7 @@
 | [0207-course-schedule](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0210-course-schedule-ii/) | Medium |
 | [0261-graph-valid-tree](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0261-graph-valid-tree/) | Medium |
+| [0269-alien-dictionary](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0269-alien-dictionary/) | Hard |
 | [0323-number-of-connected-components-in-an-undirected-graph](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0323-number-of-connected-components-in-an-undirected-graph/) | Medium |
 | [0417-pacific-atlantic-water-flow](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
 | [0463-island-perimeter](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0463-island-perimeter/) | Easy |
@@ -436,6 +439,7 @@
 | [0207-course-schedule](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0210-course-schedule-ii/) | Medium |
 | [0261-graph-valid-tree](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0261-graph-valid-tree/) | Medium |
+| [0269-alien-dictionary](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0269-alien-dictionary/) | Hard |
 | [0286-walls-and-gates](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0286-walls-and-gates/) | Medium |
 | [0323-number-of-connected-components-in-an-undirected-graph](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0323-number-of-connected-components-in-an-undirected-graph/) | Medium |
 | [0417-pacific-atlantic-water-flow](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
@@ -461,6 +465,7 @@
 | [0207-course-schedule](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0210-course-schedule-ii/) | Medium |
 | [0261-graph-valid-tree](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0261-graph-valid-tree/) | Medium |
+| [0269-alien-dictionary](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0269-alien-dictionary/) | Hard |
 | [0323-number-of-connected-components-in-an-undirected-graph](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0323-number-of-connected-components-in-an-undirected-graph/) | Medium |
 | [0547-number-of-provinces](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0684-redundant-connection/) | Medium |
@@ -474,12 +479,14 @@
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0210-course-schedule-ii/) | Medium |
+| [0269-alien-dictionary](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0269-alien-dictionary/) | Hard |
 | [0802-find-eventual-safe-states](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [1462-course-schedule-iv](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/1462-course-schedule-iv/) | Medium |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0207-course-schedule/) | Medium |
+| [0269-alien-dictionary](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/0269-alien-dictionary/) | Hard |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/Akshaya-Sathappan/LeetCode/tree/main/1557-minimum-number-of-vertices-to-reach-all-nodes/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
