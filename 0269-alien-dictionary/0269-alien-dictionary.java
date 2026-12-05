@@ -39,7 +39,7 @@ class Solution {
             }
         }
 
-        StringBuffer str = new StringBuffer();
+        StringBuilder str = new StringBuilder();
 
         while(!q.isEmpty()){
             char chr = q.poll();
